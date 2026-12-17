@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-17T01:20:43.104Z",
+  "bolivia": {
+    "qr": "donaciones-qr.jpg",
+    "sha512": "63eb4bc41369b4f9d0d1f32c3059f0019c6f897f06e9e64f81a6fe60f04d76b0db0de5101461780e45759f24374e107f2dc4301b4645b0091881f923149cfd46"
+  },
+  "usdt": {
+    "red": "BEP20",
+    "direccion": "0x9e5350bEa976FDD7e1D93392cDfCaD90Ad114299"
+  },
+  "binancePay": {
+    "payId": "35283416"
+  },
+  "skrill": {
+    "email": "oconner999@gmail.com"
+  }
+}
