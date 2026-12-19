@@ -22,10 +22,12 @@ Editor de video gratuito, sin anuncios y sin marca de agua, para Windows.
    todas formas**. Sale porque la app no tiene un certificado de pago de Windows.
 3. Sigue los pasos. No pide permisos de administrador.
 
-*1. Download `VidrakEditor-<version>-setup.exe` and open it.*
-*2. If the blue "Windows protected your PC" notice appears, click **More info** and then **Run
-anyway**. It appears because the app doesn't have a paid Windows certificate.*
-*3. Follow the steps. It doesn't ask for administrator rights.*
+*In English:*
+
+1. *Download `VidrakEditor-<version>-setup.exe` and open it.*
+2. *If the blue "Windows protected your PC" notice appears, click **More info** and then **Run
+   anyway**. It appears because the app doesn't have a paid Windows certificate.*
+3. *Follow the steps. It doesn't ask for administrator rights.*
 
 Descárgalo solo desde esta página. *Download it only from this page.*
 
