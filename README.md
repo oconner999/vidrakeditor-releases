@@ -9,11 +9,20 @@ Editor de video gratuito, sin anuncios y sin marca de agua, para Windows.
 > ⚠️ **Versión beta:** puede tener errores. Guarda copias de tus archivos importantes.
 > *Beta version: it may have bugs. Keep copies of your important files.*
 
+## Guía de uso / User guide
+
+**[Guía de uso en español](guia/GUIA.md)** · ***[User guide in English](guia/GUIDE.md)***
+
+También está en la app: **Ayuda > Guía de uso**. *It's also in the app: **Help > User guide**.*
+
 ## Requisitos / Requirements
 
-- Windows 10 u 11 de 64 bits. *Windows 10 or 11, 64-bit.*
-- Funciona con o sin tarjeta de video (NVIDIA, Intel o AMD). *Works with or without a graphics card
-  (NVIDIA, Intel or AMD).*
+- **Sistema:** Windows 10 u 11 de 64 bits. *System: Windows 10 or 11, 64-bit.*
+- **Procesador:** Intel Core de 6.ª generación o más nuevo, o AMD Ryzen. *Processor: 6th-generation
+  Intel Core or newer, or AMD Ryzen.*
+- **Memoria:** 8 GB de RAM; 16 GB recomendado para 4K. *Memory: 8 GB of RAM; 16 GB recommended for 4K.*
+- **Tarjeta de video:** opcional. NVIDIA, Intel o AMD aceleran la exportación. *Graphics card: optional.
+  NVIDIA, Intel or AMD speed up exporting.*
 
 ## Cómo instalar / How to install
 
