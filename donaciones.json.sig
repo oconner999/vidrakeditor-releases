@@ -2,6 +2,6 @@
   "v": 1,
   "clave": "principal",
   "nombre": "donaciones.json",
-  "sha512": "d4b6138c06275264093068e0fce25d5d0fa8c8853434ac5ef1a353592afdfdb5b12be186b0dedd416a6730b1d178849bb7d9703f675d340c54a279c1f04a6612",
-  "firma": "5UCdmOOEdwDOc3PkuJ0n+UgMUD7/A16R9zO/7I+8aPG8pjVRpzOdTZaOuRbnqmEg73aoKNGVkoY55eIzkWFKAg=="
+  "sha512": "57f62bcd0f7f37caf626a7c3e2cec8da0efe502c1109aa88c45a092df6e03860044a745df7b54658811745d619fbf529bf3eb772cd1911debd71e060945ed086",
+  "firma": "Ri1EhUzrJ7RjuRL4V2jhwA/OHs7IsW0qIC30xt9uHQowgDxOlPnLM7oiiHgp6o+MhMkUURJp3zLxhct3n+MJAw=="
 }
